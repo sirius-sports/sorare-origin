@@ -130,6 +130,21 @@
     .section-body { color: var(--text2); line-height: 1.9; font-size: 14px; }
 
     .toc-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+    .news-strip { background: var(--bg2); border-bottom: 1px solid var(--border); padding: 10px 0; font-size: 12px; }
+    .news-strip-inner { max-width: 860px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; gap: 10px; }
+    .news-strip-label { font-size: 10px; font-weight: 700; letter-spacing: 1px; padding: 2px 8px; border-radius: 4px; white-space: nowrap; background: var(--nba); color: #fff; }
+    .news-strip-text { color: var(--text2); }
+    .news-strip-date { color: var(--text3); margin-left: auto; white-space: nowrap; }
+    .news-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    .news-card + .news-card { margin-top: 12px; }
+    .news-card-header { padding: 14px 18px 10px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--border); }
+    .news-badge { font-size: 10px; font-weight: 700; letter-spacing: 1px; padding: 3px 8px; border-radius: 4px; background: var(--nba); color: #fff; }
+    .news-card-title { font-size: 14px; font-weight: 700; color: var(--text); }
+    .news-card-date { font-size: 11px; color: var(--text3); margin-left: auto; }
+    .news-card-body { padding: 14px 18px; font-size: 13px; color: var(--text2); line-height: 1.8; }
+    .news-card-body ul { margin: 8px 0 8px 16px; }
+    .news-card-body li { margin-bottom: 4px; }
+    .news-card-tag { display: inline-block; background: var(--bg3); color: var(--text3); font-size: 11px; padding: 2px 8px; border-radius: 4px; margin: 2px 2px 2px 0; }
     @media (max-width: 600px) { .toc-list { grid-template-columns: 1fr; } }
     .toc-list li a { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 8px; background: var(--bg2); color: var(--text2); text-decoration: none; font-size: 13px; transition: all 0.18s; border: 1px solid var(--border); }
     .toc-list li a:hover { color: var(--nba-light); border-color: var(--nba-light); background: rgba(234,88,12,0.08); }
@@ -240,7 +255,56 @@
     </div>
   </div>
 
+  <div class="news-strip">
+    <div class="news-strip-inner">
+      <span class="news-strip-label">NEWS</span>
+      <span class="news-strip-text">🔥 ホットストリーク報酬2倍 — 今季まだChampionのレベル1を達成していない人が対象。1月21日まで。</span>
+      <span class="news-strip-date">2026.12.21</span>
+    </div>
+  </div>
+
   <div class="content">
+
+    <div class="section">
+      <div class="section-title">LATEST NEWS</div>
+      <div class="section-heading">開催中のイベント</div>
+      <div class="news-card">
+        <div class="news-card-header">
+          <span class="news-badge">NBA</span>
+          <span class="news-card-title">🔥 ホットストリーク報酬2倍（デビューブースト）</span>
+          <span class="news-card-date">2026.12.21</span>
+        </div>
+        <div class="news-card-body">
+          <p>今シーズン、<strong>In-Season Champion Limited</strong>のレベル1をまだ達成していないマネージャーは、ホットストリークの報酬が<strong>2倍</strong>になります。ストリークが途切れても、期間中に始め直せば何度でも2倍です。</p>
+          <ul>
+            <li>期間：12月21日 22時（日本時間）〜 1月21日</li>
+            <li>対象大会：NBA In-Season Hot Streaks Champion（Limited）だけ</li>
+            <li>対象者：今季Championのレベルを1つも達成していない人。アカウント作成が12月21日より前</li>
+            <li>1月21日を過ぎると、ストリークが続いていても通常の報酬に戻ります。早く始めるほど2倍で遊べる週が増えます</li>
+          </ul>
+          <p style="font-size:11px; color:var(--text3);">出典：<a href="https://sorare.com/blog/nba/december-series-2x-debut-boost-nba-pro-hot-streaks" target="_blank" rel="noopener">Sorare公式ブログ</a>（12月21日）</p>
+          <div><span class="news-card-tag">1月21日まで</span><span class="news-card-tag">Champion Limited</span></div>
+        </div>
+      </div>
+      <div class="news-card">
+        <div class="news-card-header">
+          <span class="news-badge">NBA</span>
+          <span class="news-card-title">🔮 Divination（Arcadeの新セット）</span>
+          <span class="news-card-date">2026.10.30</span>
+        </div>
+        <div class="news-card-body">
+          <p>NBAのArcadeに新セット<strong>Divination</strong>が登場。スター制（5人で合計16スター以内）、NBA初のスクワッド（仲間と点を合わせて目標を目指す）が入りました。</p>
+          <ul>
+            <li>期間：10月30日〜少なくとも1月4日まで</li>
+            <li>スターターパック：8枚（4つ星1枚・Shiny1枚・Holo1枚・好きなチームの選手3枚を含む）</li>
+            <li>カードの種類で得点ボーナス：Standard 0%／Shiny 5%／Holo 10%／Shiny Four Suits 15%／Holo Eclipse 20%／Legendary 30%</li>
+            <li>コレクションボーナスは廃止</li>
+          </ul>
+          <p style="font-size:11px; color:var(--text3);">出典：<a href="https://sorare.com/blog/nba/divination-hits-the-court" target="_blank" rel="noopener">Sorare公式ブログ</a>（10月30日）</p>
+          <div><span class="news-card-tag">1月4日まで（予定）</span><span class="news-card-tag">Arcade</span><span class="news-card-tag">スクワッド</span></div>
+        </div>
+      </div>
+    </div>
 
     <div class="section">
       <div class="section-title">CONTENTS</div>
@@ -367,15 +431,15 @@
       <div class="section-title">REFERRAL</div>
       <div class="section-heading">Sorareを始める方へ — 登録で特典がつきます</div>
       <div class="referral-box">
-        <div class="referral-title">🎁 このリンクから登録すると 最大 <a href="https://sorare.com/r/tategami" target="_blank" rel="noopener" style="color:#fb923c; text-decoration:underline">$50クレジット（カード購入券）</a> 付き</div>
-        <div class="referral-desc"><p>このサイトのリンクからSorareに登録すると、あなたに最大$50クレジット（カード購入券）が付与されます。</p></div>
+        <div class="referral-title">🎁 このリンクから登録すると <a href="https://sorare.com/r/tategami" target="_blank" rel="noopener" style="color:#fb923c; text-decoration:underline">プライマリーでの購入が50%オフ</a>（割引は合計最大$50まで）</div>
+        <div class="referral-desc"><p>このサイトのリンクから登録して条件を満たすと、オークションとインスタントバイでカードを買うときに<strong>50%オフ</strong>になります。割引できる額は合計で最大$50までです（定価$100分まで半額）。</p><p>割引は30日以内に使います。割引で買ったカードは14日間売れません。マネージャーセールには使えません。</p></div>
         <div class="referral-steps">
-          <div class="referral-step"><div class="referral-step-num">1</div><div>リンクから登録し、メールアドレスと電話番号を認証する</div></div>
-          <div class="referral-step"><div class="referral-step-num">2</div><div>プライマリーマーケット（オークション or 即時購入）でカードを5枚購入する</div></div>
-          <div class="referral-step"><div class="referral-step-num">3</div><div>購入したカードを使って2つの異なるGW（ゲームウィーク）でチームを編成する</div></div>
+          <div class="referral-step"><div class="referral-step-num">1</div><div>リンクから登録し、電話番号を認証する</div></div>
+          <div class="referral-step"><div class="referral-step-num">2</div><div>その競技のプライマリーマーケット（オークション or インスタントバイ）でカードを5枚購入する</div></div>
+          <div class="referral-step"><div class="referral-step-num">3</div><div>2つのGW（ゲームウィーク）でラインナップを提出する</div></div>
         </div>
         <a class="referral-link-btn" href="https://sorare.com/r/tategami" target="_blank" rel="noopener">→ Sorareに登録する</a>
-        <div class="referral-note">QRコードで登録できます。QRコードはSorareアプリ内から確認できます。</div>
+        <div class="referral-note">※ 特典は1人1競技だけです（最初に条件を満たした競技）。紹介リンク経由の登録では、管理者にも同じ割引が付きます。2026年12月時点のSorare公式ヘルプに基づいています。</div>
       </div>
     </div>
 

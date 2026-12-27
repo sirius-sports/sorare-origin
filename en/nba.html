@@ -134,6 +134,21 @@
     .section-body { color: var(--text2); line-height: 1.9; font-size: 14px; }
 
     .toc-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+    .news-strip { background: var(--bg2); border-bottom: 1px solid var(--border); padding: 10px 0; font-size: 12px; }
+    .news-strip-inner { max-width: 860px; margin: 0 auto; padding: 0 24px; display: flex; align-items: center; gap: 10px; }
+    .news-strip-label { font-size: 10px; font-weight: 700; letter-spacing: 1px; padding: 2px 8px; border-radius: 4px; white-space: nowrap; background: var(--nba); color: #fff; }
+    .news-strip-text { color: var(--text2); }
+    .news-strip-date { color: var(--text3); margin-left: auto; white-space: nowrap; }
+    .news-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    .news-card + .news-card { margin-top: 12px; }
+    .news-card-header { padding: 14px 18px 10px; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--border); }
+    .news-badge { font-size: 10px; font-weight: 700; letter-spacing: 1px; padding: 3px 8px; border-radius: 4px; background: var(--nba); color: #fff; }
+    .news-card-title { font-size: 14px; font-weight: 700; color: var(--text); }
+    .news-card-date { font-size: 11px; color: var(--text3); margin-left: auto; }
+    .news-card-body { padding: 14px 18px; font-size: 13px; color: var(--text2); line-height: 1.8; }
+    .news-card-body ul { margin: 8px 0 8px 16px; }
+    .news-card-body li { margin-bottom: 4px; }
+    .news-card-tag { display: inline-block; background: var(--bg3); color: var(--text3); font-size: 11px; padding: 2px 8px; border-radius: 4px; margin: 2px 2px 2px 0; }
     @media (max-width: 600px) { .toc-list { grid-template-columns: 1fr; } }
     .toc-list li a { display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 8px; background: var(--bg2); color: var(--text2); text-decoration: none; font-size: 13px; transition: all 0.18s; border: 1px solid var(--border); }
     .toc-list li a:hover { color: var(--nba-light); border-color: var(--nba-light); background: rgba(234,88,12,0.08); }
@@ -246,7 +261,56 @@
     </div>
   </div>
 
+  <div class="news-strip">
+    <div class="news-strip-inner">
+      <span class="news-strip-label">NEWS</span>
+      <span class="news-strip-text">🔥 2X Hot Streak rewards — for managers who haven't cleared Champion level 1 this season. Until January 21.</span>
+      <span class="news-strip-date">2026.12.21</span>
+    </div>
+  </div>
+
   <div class="content">
+
+    <div class="section">
+      <div class="section-title">LATEST NEWS</div>
+      <div class="section-heading">Live Events</div>
+      <div class="news-card">
+        <div class="news-card-header">
+          <span class="news-badge">NBA</span>
+          <span class="news-card-title">🔥 2X Debut Boost on Hot Streaks</span>
+          <span class="news-card-date">2026.12.21</span>
+        </div>
+        <div class="news-card-body">
+          <p>If you haven't cleared level 1 of the <strong>In-Season Champion Limited</strong> this season, your Hot Streak rewards are <strong>doubled</strong>. If your streak ends, every new streak started before the boost ends is doubled too.</p>
+          <ul>
+            <li>When: December 21, 2 PM CET – January 21</li>
+            <li>Competition: NBA In-Season Hot Streaks Champion (Limited) only</li>
+            <li>Who: managers with no Champion level cleared this season, account created before December 21</li>
+            <li>After January 21 a running streak continues at standard rewards, so start early</li>
+          </ul>
+          <p style="font-size:11px; color:var(--text3);">Source: <a href="https://sorare.com/blog/nba/december-series-2x-debut-boost-nba-pro-hot-streaks" target="_blank" rel="noopener">Sorare official blog</a> (Dec 21)</p>
+          <div><span class="news-card-tag">Until Jan 21</span><span class="news-card-tag">Champion Limited</span></div>
+        </div>
+      </div>
+      <div class="news-card">
+        <div class="news-card-header">
+          <span class="news-badge">NBA</span>
+          <span class="news-card-title">🔮 Divination (new Arcade Set)</span>
+          <span class="news-card-date">2026.10.30</span>
+        </div>
+        <div class="news-card-body">
+          <p>The new <strong>Divination</strong> Set brings Stars (5 players, 16 Stars max) and, for the first time on NBA, Squads — combine scores with friends to climb the Squad Board.</p>
+          <ul>
+            <li>When: October 30 – at least January 4</li>
+            <li>Starter Pack: 8 cards incl. one 4-star player, one Shiny, one Holo and 3 players from your favorite team</li>
+            <li>Edition bonuses: Standard 0% / Shiny 5% / Holo 10% / Shiny Four Suits 15% / Holo Eclipse 20% / Legendary 30%</li>
+            <li>Collection Bonus removed</li>
+          </ul>
+          <p style="font-size:11px; color:var(--text3);">Source: <a href="https://sorare.com/blog/nba/divination-hits-the-court" target="_blank" rel="noopener">Sorare official blog</a> (Oct 30)</p>
+          <div><span class="news-card-tag">Until Jan 4 (planned)</span><span class="news-card-tag">Arcade</span><span class="news-card-tag">Squads</span></div>
+        </div>
+      </div>
+    </div>
 
     <div class="section">
       <div class="section-title">CONTENTS</div>
@@ -401,15 +465,15 @@
       <div class="section-title">REFERRAL</div>
       <div class="section-heading">Getting Started — Sign Up Bonus</div>
       <div class="referral-box">
-        <div class="referral-title">🎁 Sign up through this link and receive up to <a href="https://sorare.com/r/tategami" target="_blank" rel="noopener" style="color:#fb923c; text-decoration:underline">$50 in credit (card purchase voucher)</a></div>
-        <div class="referral-desc"><p>Register for Sorare through this site's link to receive up to $50 in credit for purchasing cards.</p></div>
+        <div class="referral-title">🎁 Sign up through this link and get <a href="https://sorare.com/r/tategami" target="_blank" rel="noopener" style="color:#fb923c; text-decoration:underline">50% off Primary Market purchases</a> (up to $50 in total discount)</div>
+        <div class="referral-desc"><p>Sign up through this site's link and complete the steps below to get <strong>50% off</strong> cards bought at Auction or Instant Buy. The total discount is capped at $50 (i.e. up to $100 of cards at half price).</p><p>Use the discount within 30 days. Cards bought with it can't be sold for 14 days. It doesn't apply to Manager Sales.</p></div>
         <div class="referral-steps">
-          <div class="referral-step"><div class="referral-step-num">1</div><div>Sign up via the link and verify your email address and phone number</div></div>
-          <div class="referral-step"><div class="referral-step-num">2</div><div>Purchase 5 cards from the Primary Market (auction or instant buy)</div></div>
-          <div class="referral-step"><div class="referral-step-num">3</div><div>Use the purchased cards to build teams in 2 different Game Weeks</div></div>
+          <div class="referral-step"><div class="referral-step-num">1</div><div>Sign up via the link and verify your phone number</div></div>
+          <div class="referral-step"><div class="referral-step-num">2</div><div>Buy 5 cards of that sport from the Primary Market (Auction or Instant Buy)</div></div>
+          <div class="referral-step"><div class="referral-step-num">3</div><div>Submit a lineup in 2 Game Weeks</div></div>
         </div>
         <a class="referral-link-btn" href="https://sorare.com/r/tategami" target="_blank" rel="noopener">→ Sign Up for Sorare</a>
-        <div class="referral-note">You can also register via QR code, available within the Sorare app.</div>
+        <div class="referral-note">* Each new manager can complete the referral for one sport only (the first one completed). The site owner receives the same discount when you sign up through this link. Based on Sorare's official help pages as of December 2026.</div>
       </div>
     </div>
 
