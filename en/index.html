@@ -363,7 +363,7 @@
     This is an unofficial fan site not affiliated with Sorare or any sports league. Game rules, rewards, and mechanics are subject to change without notice. Always check <a href="https://sorare.com" target="_blank" rel="noopener" style="color:inherit; text-decoration:underline">sorare.com</a> for the latest information. NFT card trading involves price volatility risk.
   </div>
   <div class="footer-copy">
-    © 2025 SORARE ORIGIN — Unofficial Fan Site. Not affiliated with Sorare.
+    © 2026 SORARE ORIGIN — Unofficial Fan Site. Not affiliated with Sorare.
   </div>
 </footer>
 
@@ -375,7 +375,8 @@
   fetch('../data/sorare-news.json?t=' + Date.now())
     .then(r => r.json())
     .then(data => {
-      const articles = data?.articles;
+      const ago = m => { const x = /(\d+|an?)\s+(minute|hour|day|week|month|year)/.exec(m || ''); return x && x[2] !== 'month' && x[2] !== 'year' ? m : null; };
+      const articles = (data?.articles || []).filter(a => ago(a.meta));
       if (!articles || articles.length === 0) throw new Error();
       const d = new Date(data.updatedAt);
       const fetchedDate = isNaN(d) ? '' : `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`;
@@ -383,7 +384,7 @@
         `<a class="note-article-item" href="${a.url}" target="_blank" rel="noopener">
           <span class="news-sport-badge news-badge-${a.sport}">${a.sport.toUpperCase()}</span>
           <span class="note-article-title">${a.title}</span>
-          <span class="note-article-date">${fetchedDate}</span>
+          <span class="note-article-date">${a.meta}</span>
         </a>`
       ).join('');
       document.getElementById('sorare-news').innerHTML = html;

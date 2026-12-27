@@ -258,11 +258,11 @@
     <div class="footer-notice-item">ゲームルール・報酬・仕様は予告なく変更される場合があります。最新情報は必ず <a href="https://sorare.com" target="_blank" rel="noopener" style="color:inherit; text-decoration:underline">sorare.com</a> でご確認ください。</div>
     <div class="footer-notice-item">NFTカードの購入・売却は価格変動リスクを伴います。投資・課金の判断はご自身の責任でお願いします。</div>
     <div class="footer-notice-item">Sorare・各スポーツリーグのロゴ・選手名・画像は各権利者に帰属します。</div>
-    <div class="footer-notice-item">当サイトの紹介リンク経由でご登録いただいた場合、管理者にクレジットが付与されることがあります。</div>
+    <div class="footer-notice-item">当サイトの紹介リンク経由でご登録いただいた場合、管理者にも割引特典（購入50%オフ）が付きます。</div>
   </div>
   <div class="footer-copy">
     <div style="margin-bottom:12px;"><a href="privacy" style="color:var(--text2); text-decoration:none;">プライバシーポリシー</a> | <a href="contact" style="color:var(--text2); text-decoration:none;">お問い合わせ</a></div>
-    © 2025 SORARE ORIGIN — Unofficial Fan Site. Not affiliated with Sorare.<br>
+    © 2026 SORARE ORIGIN — Unofficial Fan Site. Not affiliated with Sorare.<br>
     <span style="margin-top:6px; display:block">当サイトのコンテンツ（文章・構成・デザイン）の無断転載・複製・ミラーサイトの作成を禁じます。</span>
   </div>
 </footer>
@@ -275,7 +275,8 @@
   fetch('data/sorare-news.json?t=' + Date.now())
     .then(r => r.json())
     .then(data => {
-      const articles = data?.articles;
+      const ago = m => { const x = /(\d+|an?)\s+(minute|hour|day|week|month|year)/.exec(m || ''); if (!x) return null; const n = /^\d/.test(x[1]) ? +x[1] : 1; const u = {minute:'分',hour:'時間',day:'日',week:'週間',month:'か月',year:'年'}[x[2]]; return { n, u, old: x[2] === 'year' || x[2] === 'month' }; };
+      const articles = (data?.articles || []).filter(a => { const g = ago(a.meta); return g && !g.old; });
       if (!articles || articles.length === 0) throw new Error();
       const d = new Date(data.updatedAt);
       const fetchedDate = isNaN(d) ? '' : `${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`;
@@ -283,7 +284,7 @@
         `<a class="note-article-item" href="${a.url}" target="_blank" rel="noopener">
           <span class="news-sport-badge news-badge-${a.sport}">${a.sport.toUpperCase()}</span>
           <span class="note-article-title">${a.title}</span>
-          <span class="note-article-date">${fetchedDate}</span>
+          <span class="note-article-date">${ago(a.meta).n}${ago(a.meta).u}前</span>
         </a>`
       ).join('');
       document.getElementById('sorare-news').innerHTML = html;
