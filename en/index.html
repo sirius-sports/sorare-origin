@@ -334,7 +334,7 @@
       <div class="update-list" id="sorare-news"><div class="note-loading">Loading...</div></div>
     </div>
     <div class="update-box">
-      <div class="update-box-title">✏️ LATEST NOTE ARTICLES</div>
+      <div class="update-box-title">✏️ LATEST NOTE ARTICLES <span style="font-weight:400;font-size:11px;color:var(--text3)">— written in Japanese; links open note's English translation where available</span></div>
       <div class="update-list" id="note-articles-home"><div class="note-loading">Loading...</div></div>
     </div>
   </div>
@@ -403,7 +403,7 @@
       if (!articles || articles.length === 0) throw new Error();
       const html = articles.slice(0, 5).map(a => {
         const date = a.publishAt ? a.publishAt.replace(/-/g, '.') : '';
-        return `<a class="note-article-item" href="https://note.com/${NOTE_USER}/n/${a.key}" target="_blank" rel="noopener"><span class="note-article-title">${a.name}</span><span class="note-article-date">${date}</span></a>`;
+        return `<a class="note-article-item" href="https://note.com/${NOTE_USER}/n/${a.key}?hl=en" target="_blank" rel="noopener"><span class="note-article-title">${a.name_en || a.name}</span><span class="note-article-date">${date}</span></a>`;
       }).join('');
       document.getElementById('note-articles-home').innerHTML = html;
     })

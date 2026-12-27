@@ -4,15 +4,15 @@
   "magazine": "Sorare攻略・分析・実践記録",
   "magazineUrl": "https://note.com/sorare_nba/m/m51c987722c4c",
   "articles": [
-    { "name": "Sorare Football Jリーグ GW7　結果", "key": "n388d327cb73f", "publishAt": "2026-08-27" },
-    { "name": "Sorare Football Jリーグ GW5　結果", "key": "n43d6e8676ce1", "publishAt": "2026-08-19" },
-    { "name": "Sorare Football Jリーグ GW5　エッセンスたくさんもらえるぞ！", "key": "n00b6e45b4e51", "publishAt": "2026-08-15" },
-    { "name": "Sorare Football Jリーグ開幕直前　GW3から参戦！", "key": "n5591835ed148", "publishAt": "2026-08-07" },
-    { "name": "SorareMLB GW38結果編", "key": "n4127aa4dbdde", "publishAt": "2026-07-28" },
-    { "name": "SorareMLBで新イベントがスタート", "key": "na0088b3185d3", "publishAt": "2026-07-11" },
-    { "name": "Sorare MLB チーム編成 GW28 新編成ロジック実践編", "key": "n1aa22cce493a", "publishAt": "2026-07-07" },
-    { "name": "【Sorare MLB】RP登録の先発投手が実は超お得だった件 ②", "key": "n3c11ba05c0eb", "publishAt": "2026-07-04" },
-    { "name": "Sorare MLB チーム編成 GW27 新編成ロジック実践編", "key": "nc39f1cd7dd6f", "publishAt": "2026-07-04" },
-    { "name": "SorareMLB分析アプリを使ってデイリーミッションに挑戦！③ 結果編", "key": "n44260487c982", "publishAt": "2026-07-04" }
+    { "name": "Sorare Football Jリーグ GW7　結果", "name_en": "Sorare Football J.League GW7: Results", "key": "n388d327cb73f", "publishAt": "2026-08-27" },
+    { "name": "Sorare Football Jリーグ GW5　結果", "name_en": "Sorare Football J.League GW5: Results", "key": "n43d6e8676ce1", "publishAt": "2026-08-19" },
+    { "name": "Sorare Football Jリーグ GW5　エッセンスたくさんもらえるぞ！", "name_en": "Sorare Football J.League GW5: Lots of Essence up for grabs!", "key": "n00b6e45b4e51", "publishAt": "2026-08-15" },
+    { "name": "Sorare Football Jリーグ開幕直前　GW3から参戦！", "name_en": "Sorare Football J.League Kickoff: Joining from GW3!", "key": "n5591835ed148", "publishAt": "2026-08-07" },
+    { "name": "SorareMLB GW38結果編", "name_en": "Sorare MLB GW38: Results", "key": "n4127aa4dbdde", "publishAt": "2026-07-28" },
+    { "name": "SorareMLBで新イベントがスタート", "name_en": "A New Event Starts on Sorare MLB", "key": "na0088b3185d3", "publishAt": "2026-07-11" },
+    { "name": "Sorare MLB チーム編成 GW28 新編成ロジック実践編", "name_en": "Sorare MLB Lineup GW28: New Lineup Logic in Practice", "key": "n1aa22cce493a", "publishAt": "2026-07-07" },
+    { "name": "【Sorare MLB】RP登録の先発投手が実は超お得だった件 ②", "name_en": "[Sorare MLB] Starters Listed as RP Turned Out to Be a Great Deal (Part 2)", "key": "n3c11ba05c0eb", "publishAt": "2026-07-04" },
+    { "name": "Sorare MLB チーム編成 GW27 新編成ロジック実践編", "name_en": "Sorare MLB Lineup GW27: New Lineup Logic in Practice", "key": "nc39f1cd7dd6f", "publishAt": "2026-07-04" },
+    { "name": "SorareMLB分析アプリを使ってデイリーミッションに挑戦！③ 結果編", "name_en": "Taking on Daily Missions with My Sorare MLB Analysis App (Part 3): Results", "key": "n44260487c982", "publishAt": "2026-07-04" }
   ]
 }

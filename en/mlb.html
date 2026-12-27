@@ -473,7 +473,7 @@
       <div class="section-title">NOTE</div>
       <div class="section-heading">Read More on note</div>
       <div class="note-section-box">
-        <div class="section-body"><p>Sorare strategy articles, data analysis, and app showcases published on note.</p></div>
+        <div class="section-body"><p>Sorare strategy articles, data analysis, and app showcases published on note. Articles are written in Japanese; links open note's AI English translation where available.</p></div>
         <div class="note-articles" id="note-articles"></div>
         <a class="note-profile-link" href="https://note.com/sorare_nba/" target="_blank" rel="noopener">✏️ View note Profile</a>
       </div>
@@ -535,7 +535,7 @@
       if (!articles || articles.length === 0) throw new Error();
       const html = articles.slice(0, 5).map(a => {
         const date = a.publishAt ? a.publishAt.replace(/-/g, '.') : '';
-        return `<a class="note-article-item" href="https://note.com/${NOTE_USER}/n/${a.key}" target="_blank" rel="noopener"><span>${a.name}</span><span class="note-article-date">${date}</span></a>`;
+        return `<a class="note-article-item" href="https://note.com/${NOTE_USER}/n/${a.key}?hl=en" target="_blank" rel="noopener"><span>${a.name_en || a.name}</span><span class="note-article-date">${date}</span></a>`;
       }).join('');
       document.getElementById('note-articles').innerHTML = html;
     })
