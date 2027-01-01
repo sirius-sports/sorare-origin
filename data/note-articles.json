@@ -1,9 +1,13 @@
 {
-  "updatedAt": "2026-08-29T00:00:00.000Z",
+  "updatedAt": "2027-01-01T12:00:00.000Z",
   "user": "sorare_nba",
   "magazine": "Sorare攻略・分析・実践記録",
   "magazineUrl": "https://note.com/sorare_nba/m/m51c987722c4c",
   "articles": [
+    { "name": "Claude Codeで始める！個人で作るスポーツ分析アプリの開発環境", "name_en": "Getting Started with Claude Code: My Setup for Building Sports Analysis Apps Solo", "key": "n715d64385170", "publishAt": "2027-01-01" },
+    { "name": "Claude Codeで作った、sorare NBA・FootballのBOT編成アプリ", "name_en": "The Sorare NBA & Football Lineup Bot App I Built with Claude Code", "key": "nafbf992afc78", "publishAt": "2026-12-31" },
+    { "name": "SorareMLB レギュラーシーズン終了　いよいよポストシーズンへ", "name_en": "Sorare MLB: Regular Season Over, On to the Postseason", "key": "n9fdbc591de26", "publishAt": "2026-09-28" },
+    { "name": "Sorare NBA 新シーズン開幕直前　分析アプリもバージョンアップ", "name_en": "Sorare NBA: New Season Tip-Off Is Near, and My Analysis App Gets an Upgrade", "key": "ne66be055d4a5", "publishAt": "2026-09-27" },
     { "name": "Sorare Football Jリーグ GW7　結果", "name_en": "Sorare Football J.League GW7: Results", "key": "n388d327cb73f", "publishAt": "2026-08-27" },
     { "name": "Sorare Football Jリーグ GW5　結果", "name_en": "Sorare Football J.League GW5: Results", "key": "n43d6e8676ce1", "publishAt": "2026-08-19" },
     { "name": "Sorare Football Jリーグ GW5　エッセンスたくさんもらえるぞ！", "name_en": "Sorare Football J.League GW5: Lots of Essence up for grabs!", "key": "n00b6e45b4e51", "publishAt": "2026-08-15" },
